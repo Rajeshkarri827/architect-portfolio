@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bsd {
+  font-family: "Big Shoulders Display", sans-serif;
+}
+.mono {
+  font-family: "IBM Plex Mono", monospace;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+::selection {
+  background: #2b4c7e;
+  color: #f1eee7;
+}
